@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <title>Chicken Nugget Klicker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="spiel-container">
+        <h1>🍗 Chicken Nugget Klicker 🍗</h1>
+
+        <h2 id="nuggetAnzahl">Nuggets: 0</h2>
+
+        <!-- DEIN BILD -->
+        <img src="chicken.png" id="klickBild" alt="Chicken Nugget">
+
+        <!-- SHOP + ACHIEVEMENTS -->
+        <div class="shop">
+            <h3>Shop</h3>
+
+            <button id="autoKlicker">
+                Auto-Klicker kaufen (Kosten: <span id="autoKosten">50</span>)
+            </button>
+            <p>Auto-Klicker: <span id="autoAnzahl">0</span></p>
+
+            <button id="multiUpgrade">
+                1.25x Klick-Multiplikator (Kosten: <span id="multiKosten">100</span>)
+            </button>
+            <p>Multiplikator: <span id="multiWert">1</span>x</p>
+        </div>
+
+        <div class="achievements">
+            <h3>Achievements 🏆</h3>
+            <ul id="achieveListe"></ul>
+        </div>
+
+        <div class="memes">
+            <p id="memeText">Willkommen zum Nugget Klicker! 🍗</p>
+        </div>
+
+        <p style="margin-top: 30px; font-style: italic; color: #d18aff;">
+            Von Tobi gemacht für Mattis 💜
+        </p>
+    </div>
+
+    <!-- Golden Nugget -->
+    <img src="golden_chicken.png" id="goldenNugget" alt="Golden Nugget" style="display:none;">
+
+    <!-- Klick Sound -->
+    <audio id="klickSound" src="click.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #1b0b2c;
+    text-align: center;
+    color: #fff;
+}
+
+.spiel-container {
+    margin-top: 40px;
+    text-shadow: 0 0 10px #b45cff;
+}
+
+h1 {
+    font-size: 40px;
+    color: #d18aff;
+    text-shadow: 0 0 15px #ff9aff, 0 0 30px #b45cff;
+}
+
+#klickBild {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.1s, box-shadow 0.2s;
+    box-shadow: 0 0 15px #d18aff;
+}
+
+#klickBild:active {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px #ff9aff;
+}
+
+.shop {
+    margin-top: 30px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 8px;
+    border: none;
+    background-color: #6a0dad;
+    color: #fff;
+    text-shadow: 0 0 5px #fff;
+    box-shadow: 0 0 10px #b45cff;
+    transition: 0.2s;
+}
+
+button:hover {
+    background-color: #a64de0;
+    box-shadow: 0 0 20px #ff9aff;
+}
+
+.achievements {
+    margin-top: 40px;
+}
+
+.achievements li {
+    margin: 5px 0;
+    color: #ff9aff;
+    text-shadow: 0 0 10px #d18aff;
+}
+
+.memes {
+    margin-top: 20px;
+}
+
+.memes p {
+    font-size: 20px;
+    color: #ff9aff;
+    text-shadow: 0 0 10px #d18aff, 0 0 20px #b45cff;
+}
+
+/* Golden Nugget */
+#goldenNugget {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    cursor: pointer;
+    transition: transform 0.2s, opacity 0.2s;
+    z-index: 1000;
+    box-shadow: 0 0 30px gold, 0 0 60px #ffd700, 0 0 90px #ffec8b;
+    animation: float 2s infinite alternate;
+}
+
+@keyframes float {
+    0% { transform: translateY(0px); }
+    100% { transform: translateY(-20px); }
+}
